@@ -11,7 +11,7 @@ Personal Atributes:
 * Secondary Position
 * Shirt Size
 
-Separate Table for Camper skills? or same table 
+Same table every camper, you can have all information for one camper in that "Document" 
 Skills/Camp Specific Attributes
 * Forearm Pass
 * Overhead Pass
