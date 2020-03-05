@@ -1,0 +1,1 @@
+This application will use terraform as its infrastructure, this is so users can migrate the application to their own aws account and self manage the application with ease.
