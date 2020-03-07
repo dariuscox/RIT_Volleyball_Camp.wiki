@@ -6,7 +6,7 @@ Personal Atributes:
 * Camper ID -  int
 * Camper First Name - str
 * Camper Last Name - str
-* DOB - datetime?
+* DOB - str - datetime format (python) 
 * Commuter - str
 * Grade - int
 * Primary Position - str
