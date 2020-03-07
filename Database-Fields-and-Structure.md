@@ -25,3 +25,5 @@ Optional
 * Standing Reach - int
 * Attack Reach - int
 * Vertical Jump - int
+* camper image - str - Store images in s3 then put a url to the s3 image in the db, that way i dont render the images on the fly from the db.
+
