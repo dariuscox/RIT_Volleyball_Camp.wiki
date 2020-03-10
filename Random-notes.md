@@ -1,6 +1,8 @@
 * How will I handle users, will I use aws cognito, maybe a lambda authorizer?? need to research
 * using us east 2
 
+**Pyenv Installation**
+
 ```
 # Install Homebrew if it isn't already available
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
