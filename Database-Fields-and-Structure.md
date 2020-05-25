@@ -3,10 +3,10 @@ This application will use AWS Dynamo DB as its database.
 Table Campers
 
 Personal Atributes:
-* Camper ID -  int
+* Camper ID -  int (Partition Key)
 * Camper First Name - str
-* Camper Last Name - str
-* DOB - str - datetime format (python) 
+* Camper Last Name - str (Secondary partition key)
+* DOB - str - datetime format (python) (Secondary Sort Key)
 * Commuter - str
 * Grade - int
 * Primary Position - str
